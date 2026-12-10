@@ -10,7 +10,7 @@ Tableau
 Kaggle (https://www.kaggle.com/datasets/bravehart101/sample-supermarket-dataset)
 
 **Business Requirements & Analysis**
-The Superstore data looks good on surface while going through its total sales, profit, margin and other key factors. The products even performed well Regionally and category wise, however the real issue appears when the sub-category profit is visualized. It clearly reflects a few products performing badly, especially Tables sub-category under Furniture category. Hence this dashboard is desined to unveil the factors affecting the profit at sub-category level.
+The Superstore data looks good on the surface while going through its total sales, profit, margin and other key factors. The products even performed well Regionally and category wise, however the real issue appears when the sub-category profit is visualized. It clearly reflects a few products performing badly, especially Tables sub-category under Furniture category. Hence this dashboard is desined to unveil the factors affecting the profit at sub-category level.
 
 Worksheets that helped me to decode the issue:
 1. KPIs – Total Sales, Total Profit, Tables Profit Margin, East Margin, West Margin.
