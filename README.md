@@ -1,15 +1,19 @@
 # Sample Superstore – Sales & Profitability Analysis
 **1. Project Overview**
+
 Analyzed Sample Superstore dataset to understand overall sales performance, profitability, and regional business performance. The dashboard highlights underperforming sub-categories and what might be causing the loss of money. It will help to identify opportunities for improving business performance.
 
 **2. Tech Stack**
+
 Excel
 Tableau
 
 **3. Data Source**
+
 Kaggle (https://www.kaggle.com/datasets/bravehart101/sample-supermarket-dataset)
 
 **4. Analysis and Dashboard Components**
+
 At a broad level, the Superstore is doing well as far as sales and profit go. However, when I looked at each sub-category of products, I found that there were some serious profitability problems with one sub-category in particular. That was the Tables sub-category in the Furniture category. This study looks into what is causing these losses, and focuses on how well regions are performing, how profitable individual products are, and how discounts have affected profits.
 
 Worksheets that helped me to decode the issue:
