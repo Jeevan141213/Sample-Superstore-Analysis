@@ -22,7 +22,7 @@ Worksheets that helped me to decode the issue:
 7. Discount Analysis
 
 **Key Insights**
-Technology emerged as the leading category in terms of sales and profitability.
+* Technology emerged as the leading category in terms of sales and profitability.
 Tables recorded an overall negative profit margin of approximately 8.56%.
 The East region experienced the highest losses in the Tables sub-category, while the West region remained profitable.
 Product-level analysis highlighted a relationship between higher discounting and weaker profitability in the East region.
