@@ -1,13 +1,14 @@
 # Sample Superstore – Sales & Profitability Analysis
 **1. Project Overview**
+
 Analyzed Sample Superstore dataset to understand overall sales performance, profitability, and regional business performance. The dashboard highlights underperforming sub-categories and what might be causing the loss of money. It will help to identify opportunities for improving business performance.
 
-**2. Tech Stack**
+**2. Tech Stack:**
 
 Excel
 Tableau
 
-**3. Data Source**
+**3. Data Source:**
 
 Kaggle (https://www.kaggle.com/datasets/bravehart101/sample-supermarket-dataset)
 
