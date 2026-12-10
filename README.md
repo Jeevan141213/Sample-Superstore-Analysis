@@ -23,9 +23,9 @@ Worksheets that helped me to decode the issue:
 
 **Key Insights**
 * Technology emerged as the leading category in terms of sales and profitability.
-Tables recorded an overall negative profit margin of approximately 8.56%.
-The East region experienced the highest losses in the Tables sub-category, while the West region remained profitable.
-Product-level analysis highlighted a relationship between higher discounting and weaker profitability in the East region.
+* Tables recorded an overall negative profit margin of approximately 8.56%.
+* The East region experienced the highest losses in the Tables sub-category, while the West region remained profitable.
+* Product-level analysis highlighted a relationship between higher discounting and weaker profitability in the East region.
 
 **Screenshot**
 ![Dashboard Preview](https://github.com/Jeevan141213/Sample-Superstore-Analysis/blob/main/Snapshot%20of%20Superstore%20Dashboard.png)
